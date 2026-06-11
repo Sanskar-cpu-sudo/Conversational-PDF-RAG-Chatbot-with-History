@@ -42,8 +42,7 @@ project/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/pdf-conversational-rag-chatbot.git
-cd pdf-conversational-rag-chatbot
+https://github.com/Sanskar-cpu-sudo/Conversational-PDF-RAG-Chatbot-with-History
 ```
 
 ### 2. Create a Virtual Environment
